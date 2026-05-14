@@ -1,0 +1,16 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "React Basics",
+      "author": "John Doe",
+      "description": "Introduction to React"
+    },
+    {
+      "id": 2,
+      "title": "JavaScript Guide",
+      "author": "David",
+      "description": "Learn JavaScript deeply"
+    }
+  ]
+}
